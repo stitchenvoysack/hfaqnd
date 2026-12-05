@@ -1,0 +1,910 @@
+<resources>
+    <!-- App & Branding -->
+    <string name="app_name" translatable="false">Findex</string>
+    <string name="app_tagline">Material 3 Expressive File Explorer</string>
+
+    <!-- Navigation Drawer -->
+    <string name="drawer_title" translatable="false">Findex</string>
+    <string name="drawer_subtitle">Files &amp; Cloud Storage</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_storage_graph">Storage Graph</string>
+    <string name="nav_storage_cleaner">Storage Cleaner</string>
+    <string name="nav_whatsapp_cleaner">WhatsApp Cleaner</string>
+    <string name="nav_telegram_cleaner">Telegram Cleaner</string>
+    <string name="nav_instagram_cleaner">Instagram Cleaner</string>
+    <string name="nav_app_cleaner">App Cleaner</string>
+    <string name="nav_dual_pane">Dual pane</string>
+    <string name="dual_compare">Compare folders</string>
+    <string name="dual_swap">Swap panes</string>
+    <string name="dual_select_missing">Select items missing in the other pane</string>
+    <string name="dual_copy_to">Copy to other pane</string>
+    <string name="dual_move_to">Move to other pane</string>
+    <string name="dual_up">Up one folder</string>
+    <string name="cmp_only_here">Only here</string>
+    <string name="cmp_newer">Newer here</string>
+    <string name="cmp_older">Older here</string>
+    <string name="cmp_different">Different</string>
+    <string name="cmp_same">Same</string>
+    <string name="nav_archive_manager">Archive Manager</string>
+    <string name="nav_network_storage">Network Storage</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_recycle_bin">Recycle bin</string>
+    <string name="nav_tabs">Tabs</string>
+    <string name="nav_search">Search</string>
+    <plurals name="tabs_open_count">
+        <item quantity="one">%d open tab</item>
+        <item quantity="other">%d open tabs</item>
+    </plurals>
+    <string name="tabs_close_all">Close all tabs</string>
+    <string name="tabs_empty_title">No open tabs</string>
+    <string name="tabs_empty_body">Start a new tab to browse your files</string>
+    <string name="tabs_current">Current tab</string>
+    <string name="cd_close_tab">Close tab %1$s</string>
+
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Your files, beautifully organised</string>
+    <string name="onboarding_body">Findex needs access to all files to browse, copy, compress and clean your storage.</string>
+    <string name="onboarding_point_access">Browse every folder, SD card and USB drive</string>
+    <string name="onboarding_point_fast">Copy, move and zip in the background</string>
+    <string name="onboarding_point_private">Everything stays on your device</string>
+    <string name="onboarding_permissions">Permissions</string>
+    <string name="onboarding_storage_title">All files access</string>
+    <string name="onboarding_storage_body">Required to browse and manage your files</string>
+    <string name="onboarding_notify_title">Notifications</string>
+    <string name="onboarding_notify_body">Shows progress of copy, move, compress and clean while you use other apps</string>
+    <string name="onboarding_allow">Allow</string>
+    <string name="onboarding_granted">Granted</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_storage_required">Allow all files access to continue</string>
+    <string name="onboarding_notify_hint">Without notifications, progress shows only inside Findex</string>
+    <string name="error_no_app">No app can open this file</string>
+    <string name="save_to_findex">Save to Findex</string>
+    <string name="save_to_findex_hint">Open a folder, then tap Save</string>
+    <string name="error_open_unsupported">Findex can\'t open this file</string>
+
+    <!-- Tabs -->
+    <string name="tab_device">Device</string>
+    <string name="tab_network">Network</string>
+
+    <!-- Storage Drives -->
+    <string name="storage_internal">Internal Storage</string>
+    <string name="storage_sdcard">SD Card</string>
+    <string name="storage_network">Network Storage</string>
+    <string name="storage_usb">USB Drive</string>
+    <string name="storage_used_of">%1$s used of %2$s</string>
+    <string name="storage_free_space">%1$s free</string>
+    <string name="storage_scanning">Scanning storage…</string>
+    <string name="storage_no_network_drives">No network drives connected. Tap + to connect via SMB / WebDAV / FTP.</string>
+    <string name="storage_add_network">Add Network Drive</string>
+
+    <string name="storage_used_label">used</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">Your files, organised</string>
+    <string name="section_categories">Categories</string>
+    <string name="section_bookmarks">Bookmarks</string>
+    <string name="section_recents">Recent files</string>
+    <string name="cd_open_drawer">Open navigation drawer</string>
+    <string name="cd_browse_drive">Browse storage</string>
+    <plurals name="item_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+
+    <!-- File Categories -->
+    <string name="category_photos">Photos</string>
+    <string name="category_videos">Videos</string>
+    <string name="category_audio">Audio</string>
+    <string name="category_documents">Documents</string>
+    <string name="category_downloads">Downloads</string>
+    <string name="category_archives">Archives</string>
+    <string name="category_apks">APKs</string>
+
+    <!-- Quick Suggestions & Tools -->
+    <string name="section_suggestions">Quick Tools</string>
+    <string name="cleaner_title">Storage Cleaner</string>
+    <string name="cleaner_desc">Free up space by clearing junk and temporary cache</string>
+    <string name="whatsapp_cleaner_title">WhatsApp Cleaner</string>
+    <string name="whatsapp_cleaner_desc">Clean sent media, voice notes, stickers and backups</string>
+    <string name="storage_graph_title">Storage Analyzer</string>
+    <string name="storage_graph_desc">Visualize large files and folder space distribution</string>
+
+    <!-- File Actions -->
+    <string name="action_cut">Cut</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_details">Details</string>
+    <string name="action_compress">Compress</string>
+    <string name="action_extract">Extract</string>
+    <string name="action_share">Share</string>
+    <string name="action_select_all">Select All</string>
+    <string name="action_deselect_all">Deselect</string>
+    <string name="action_search">Search files</string>
+    <string name="action_clean">Clean Now</string>
+    <string name="action_new_folder">New Folder</string>
+    <string name="action_new_tab">New Tab</string>
+    <string name="action_close_tab">Close Tab</string>
+    <string name="action_open_in_new_tab">Open in new tab</string>
+    <string name="detail_empty_hint">Select a file to see its preview and details here</string>
+    <string name="cd_close_details">Close details</string>
+    <string name="rail_graph">Graph</string>
+    <string name="rail_cleaner">Cleaner</string>
+    <string name="rail_whatsapp">WhatsApp</string>
+    <string name="rail_bin">Bin</string>
+    <string name="action_copy_path">Copy path</string>
+    <string name="path_copied">Path copied to clipboard</string>
+    <string name="preview_file">Preview</string>
+    <string name="preview_play_video">Play video</string>
+    <string name="preview_play_audio">Play audio</string>
+    <string name="preview_lines_truncated">%1$d lines shown</string>
+    <string name="preview_empty_file">Empty file</string>
+    <string name="details_item_info">Item details</string>
+
+    <string name="action_open">Open</string>
+    <string name="action_create">Create</string>
+    <string name="action_bookmark">Add bookmark</string>
+    <string name="action_remove_bookmark">Remove bookmark</string>
+    <string name="bookmark_added">Bookmark added</string>
+    <string name="bookmark_removed">Bookmark removed</string>
+
+    <!-- Explorer -->
+    <string name="cd_back">Back</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_more_actions">More actions for %1$s</string>
+    <string name="cd_grid_view">Grid view</string>
+    <string name="cd_list_view">List view</string>
+    <string name="cd_clear_selection">Clear selection</string>
+    <string name="cd_clear_clipboard">Clear clipboard</string>
+    <string name="cd_create_menu">Create</string>
+    <string name="cd_show_password">Show password</string>
+    <string name="cd_hide_password">Hide password</string>
+    <string name="empty_folder_title">This folder is empty</string>
+    <string name="empty_folder_body">Paste files here or create a new folder.</string>
+    <string name="label_name">Name</string>
+    <string name="label_archive_name">Archive name</string>
+    <string name="error_invalid_name">Names can\'t contain “/”</string>
+    <string name="error_rename">Couldn\'t rename — the name may already exist</string>
+    <string name="error_new_folder">Couldn\'t create folder — the name may already exist</string>
+    <string name="sort_title">Sort &amp; view</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_date">Date modified</string>
+    <string name="sort_size">Size</string>
+    <string name="sort_type">Type</string>
+    <string name="sort_ascending">Ascending</string>
+    <string name="sort_descending">Descending</string>
+    <string name="show_hidden_files">Show hidden files</string>
+    <string name="details_path">Location</string>
+    <string name="details_modified">Modified</string>
+    <string name="details_type">Type</string>
+    <string name="details_size">Size</string>
+    <string name="details_contains">Contains</string>
+    <string name="delete_body">This can\'t be undone.</string>
+    <plurals name="delete_title">
+        <item quantity="one">Delete %d item?</item>
+        <item quantity="other">Delete %d items?</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">%d file</item>
+        <item quantity="other">%d files</item>
+    </plurals>
+    <plurals name="folder_count">
+        <item quantity="one">%d folder</item>
+        <item quantity="other">%d folders</item>
+    </plurals>
+    <plurals name="paste_here">
+        <item quantity="one">Paste %d item</item>
+        <item quantity="other">Paste %d items</item>
+    </plurals>
+    <plurals name="save_here">
+        <item quantity="one">Save %d file here</item>
+        <item quantity="other">Save %d files here</item>
+    </plurals>
+    <plurals name="move_here">
+        <item quantity="one">Move %d item here</item>
+        <item quantity="other">Move %d items here</item>
+    </plurals>
+
+    <string name="action_show_in_folder">Show in folder</string>
+    <string name="category_empty">Nothing here yet</string>
+
+    <!-- Tools -->
+    <string name="scanning">Scanning storage…</string>
+    <string name="tool_can_free">can be freed</string>
+    <string name="tool_selected_of">%1$s selected of %2$s</string>
+    <string name="tool_all_clean_title">All clean</string>
+    <string name="tool_all_clean_body">Nothing to remove right now.</string>
+    <string name="tool_clean_confirm_title">Clean %1$s?</string>
+    <string name="tool_clean_confirm_body">Selected files will be permanently deleted.</string>
+    <string name="tool_clean_button">Clean %1$s</string>
+    <string name="tool_rescan">Scan again</string>
+    <string name="junk_thumbnails">Thumbnail caches</string>
+    <string name="junk_thumbnails_desc">Preview images apps rebuild automatically</string>
+    <string name="junk_temp">Temporary &amp; log files</string>
+    <string name="junk_temp_desc">.tmp, .log, .bak and unfinished downloads</string>
+    <string name="junk_apks">Installation files</string>
+    <string name="junk_apks_desc">APK files of apps you may have installed</string>
+    <string name="junk_empty">Empty folders</string>
+    <string name="junk_empty_desc">Folders with nothing inside</string>
+    <string name="junk_zero">Empty files</string>
+    <string name="junk_zero_desc">Files of 0 bytes; hidden marker files are kept</string>
+    <string name="telegram_cleaner_title">Telegram Cleaner</string>
+    <string name="instagram_cleaner_title">Instagram Cleaner</string>
+    <string name="tg_hint">Downloaded and sent media and files.</string>
+    <string name="ig_hint">Photos and videos Instagram saved on this device.</string>
+    <string name="tg_not_found">Telegram media not found on this device.</string>
+    <string name="ig_not_found">Instagram media not found on this device.</string>
+    <string name="app_media_files">Documents &amp; other files</string>
+    <string name="app_cleaner_title">App Cleaner</string>
+    <string name="app_cleaner_hint">Leftovers of removed apps and cache Findex can reach.</string>
+    <string name="app_cleaner_empty">No leftovers found. Android 11 and later keep other apps\' private cache out of reach.</string>
+    <string name="app_leftovers">Leftover folders</string>
+    <string name="app_leftovers_desc">Folders of uninstalled apps in Android/media, data and obb</string>
+    <string name="app_cache">App cache</string>
+    <string name="app_cache_desc">External cache of installed apps; they rebuild it</string>
+    <string name="wa_images">Images</string>
+    <string name="wa_videos">Videos</string>
+    <string name="wa_audio">Audio</string>
+    <string name="wa_voice">Voice notes</string>
+    <string name="wa_documents">Documents</string>
+    <string name="wa_stickers">Stickers</string>
+    <string name="wa_gifs">GIFs</string>
+    <string name="wa_backups">Backups &amp; databases</string>
+    <string name="wa_not_found">WhatsApp media not found on this device.</string>
+    <string name="wa_hint">Received and sent media, including private folders.</string>
+    <string name="analyzer_used">Used</string>
+    <string name="analyzer_other">Other files &amp; apps</string>
+    <string name="analyzer_free">Free</string>
+    <string name="analyzer_breakdown">Breakdown</string>
+    <string name="analyzer_largest">Largest files</string>
+    <string name="analyzer_chart_desc">Storage chart: %1$s used of %2$s</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_dynamic_color">Dynamic color</string>
+    <string name="settings_dynamic_color_desc">Match colors to your wallpaper</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_system">System default</string>
+    <string name="settings_files">Files</string>
+    <string name="settings_show_hidden_desc">Show files and folders starting with a dot</string>
+    <string name="settings_grid">Grid view by default</string>
+    <string name="settings_grid_desc">Show folders as a grid of thumbnails</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_updates">Updates</string>
+    <string name="settings_updates_subtitle">Automatic updates, release channel and checking for a new version</string>
+    <string name="settings_auto_update">Automatic updates</string>
+    <string name="settings_auto_update_desc">Check GitHub daily in the background and when Findex opens</string>
+    <string name="updates_title">Updates</string>
+    <string name="updates_current">Installed version %1$s</string>
+    <string name="settings_channel">Release channel</string>
+    <string name="channel_stable">Stable</string>
+    <string name="channel_beta">Beta</string>
+    <string name="channel_alpha">Alpha</string>
+    <string name="settings_check_updates">Check for updates</string>
+    <string name="update_checking">Checking…</string>
+    <string name="update_up_to_date">You are on the latest version</string>
+    <string name="update_available_row">Version %1$s is available</string>
+    <string name="settings_about_subtitle">Version %1$s, developer and acknowledgements</string>
+    <string name="update_title">Update available</string>
+    <string name="update_subtitle">%1$s · you are on %2$s</string>
+    <string name="update_whats_new">What\'s new</string>
+    <string name="update_install">Install</string>
+    <string name="update_allow_install">Allow installing</string>
+    <string name="update_downloading">Downloading… %1$d%%</string>
+    <string name="update_not_now">Not now</string>
+    <string name="update_failed">Update failed</string>
+    <string name="update_notification_channel_name">App Updates</string>
+    <string name="update_notification_title">Update available: %1$s</string>
+    <string name="update_notification_body">Tap to view release notes and install</string>
+    <string name="about_title">About Findex</string>
+    <string name="about_section_app">App</string>
+    <string name="about_version_build">Version %1$s · build %2$d</string>
+    <string name="about_source_code">Source code</string>
+    <string name="about_section_developer">Developer</string>
+    <string name="about_developer_tagline">Designed and built by one developer.</string>
+    <string name="about_github" translatable="false">GitHub</string>
+    <string name="about_portfolio">Portfolio</string>
+    <string name="about_section_open_source">Open source</string>
+    <string name="about_acknowledgements">Acknowledgements</string>
+    <string name="about_acknowledgements_subtitle">Libraries and projects Findex is built on</string>
+
+    <!-- Compression & Extraction -->
+    <string name="compress_dialog_title">Create Archive</string>
+    <string name="compress_format_zip" translatable="false">ZIP</string>
+    <string name="compress_format_7z" translatable="false">7Z</string>
+    <string name="compress_format_tar" translatable="false">TAR</string>
+    <string name="compress_format_tar_gz" translatable="false">TAR.GZ</string>
+    <string name="compress_format_label">Format</string>
+    <string name="compress_password_zip_only">Password protection is available for ZIP only.</string>
+    <string name="compress_password_hint">Password (optional)</string>
+    <string name="compress_password_help">With a password the archive is encrypted with AES-256.</string>
+    <string name="extract_password_hint">Password (if protected)</string>
+    <string name="extract_dialog_body">Extract “%1$s” into a new folder next to it.</string>
+    <string name="compress_button">Compress</string>
+    <string name="extract_dialog_title">Extract Archive</string>
+    <string name="extract_button">Extract</string>
+
+    <!-- Multitasking & Selection -->
+    <string name="selected_count">%1$d selected</string>
+    <string name="tabs_header">Tabs</string>
+
+    <!-- Notifications & Services -->
+    <string name="notification_channel_name">File Operations</string>
+    <string name="notification_channel_description">Progress and results of copy, move, delete and archive tasks</string>
+    <string name="operation_in_progress">Operation in progress…</string>
+    <string name="operation_completed">Operation completed</string>
+    <string name="operation_failed">Operation failed</string>
+    <string name="operation_cancelled">Operation cancelled</string>
+    <string name="operation_progress">%1$d%% · %2$s</string>
+    <plurals name="operation_queued">
+        <item quantity="one">%1$s · %2$d more queued</item>
+        <item quantity="other">%1$s · %2$d more queued</item>
+    </plurals>
+    <string name="op_title_copy">Copying %1$s item(s)</string>
+    <string name="op_title_move">Moving %1$s item(s)</string>
+    <string name="op_title_delete">Deleting %1$s item(s)</string>
+    <string name="op_title_trash">Moving %1$s item(s) to Recycle bin</string>
+    <string name="op_title_restore">Restoring %1$s item(s)</string>
+    <string name="op_title_clean">Cleaning %1$s item(s)</string>
+    <string name="op_title_compress">Compressing to %1$s</string>
+    <string name="op_title_extract">Extracting %1$s</string>
+    <string name="op_done_copy">Copied %1$s item(s)</string>
+    <string name="op_done_move">Moved %1$s item(s)</string>
+    <string name="op_done_delete">Deleted %1$s item(s)</string>
+    <string name="op_done_trash">Moved %1$s item(s) to Recycle bin</string>
+    <string name="op_done_restore">Restored %1$s item(s)</string>
+    <string name="op_done_clean">Cleaned %1$s item(s)</string>
+    <string name="op_done_compress">Created %1$s</string>
+    <string name="op_done_extract">Extracted %1$s</string>
+    <string name="op_done_batch_rename">Renamed %1$s item(s)</string>
+    <string name="op_done_image_transform">Compressed %1$s image(s)</string>
+    <string name="op_done_vault_import">Moved %1$s item(s) to the vault</string>
+    <string name="op_done_vault_export">Restored %1$s item(s) from the vault</string>
+    <string name="op_done_vault_delete">Deleted %1$s item(s) from the vault</string>
+    <string name="operation_cancelled_body">Stopped before finishing</string>
+    <string name="error_wrong_password">Wrong or missing password</string>
+    <string name="error_unsupported_archive">This archive format or version isn\'t supported</string>
+    <string name="error_no_space">Not enough storage space</string>
+    <string name="error_into_itself">A folder can\'t be copied into itself</string>
+    <string name="error_access_denied">Permission denied for this location</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+
+    <!-- Recycle bin -->
+    <plurals name="trash_title">
+        <item quantity="one">Move %d item to Recycle bin?</item>
+        <item quantity="other">Move %d items to Recycle bin?</item>
+    </plurals>
+    <string name="trash_body">You can restore it from the Recycle bin for 30 days.</string>
+    <string name="delete_permanently">Delete permanently</string>
+    <string name="action_move_to_bin">Move to bin</string>
+    <string name="action_restore">Restore</string>
+    <string name="action_empty_bin">Empty bin</string>
+    <string name="undo">Undo</string>
+    <plurals name="moved_to_bin">
+        <item quantity="one">%d item moved to Recycle bin</item>
+        <item quantity="other">%d items moved to Recycle bin</item>
+    </plurals>
+    <string name="recycle_bin_hint">Items are deleted forever after 30 days</string>
+    <string name="recycle_bin_empty">Recycle bin is empty</string>
+
+    <!-- File Inspector & Preview -->
+    <string name="details_dimensions">Dimensions</string>
+    <string name="details_resolution">Resolution</string>
+    <string name="details_duration">Duration</string>
+    <string name="details_megapixels">%1$.1f MP</string>
+    <string name="details_artist">Artist</string>
+    <string name="details_album">Album</string>
+    <string name="details_package">Package</string>
+    <string name="details_version">Version</string>
+    <string name="details_checksums">Checksums</string>
+    <string name="details_calculate_hash">Calculate checksums</string>
+    <string name="details_calculating">Calculating…</string>
+    <string name="details_copied_hash">Checksum copied to clipboard</string>
+    <string name="preview_fullscreen">Fullscreen</string>
+    <string name="preview_zoom_hint">Pinch to zoom · Double-tap to zoom</string>
+    <string name="action_open_in_another_app">Open in another app</string>
+    <string name="action_rotate">Rotate</string>
+    <string name="action_reset_zoom">Reset zoom</string>
+    <string name="viewer_item_position">%1$d of %2$d</string>
+    <string name="preview_copy_text">Copy content</string>
+    <string name="preview_text_copied">Content copied to clipboard</string>
+    <string name="preview_lines_count">%1$d lines</string>
+    <string name="preview_archive_type">%1$s Archive</string>
+    <string name="action_install">Install</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_open_folder">Open folder</string>
+    <string name="details_overview">Overview</string>
+    <string name="details_exact_bytes">%1$s bytes</string>
+    <!-- Search -->
+    <string name="search_hint">Search files and folders</string>
+    <string name="search_prompt">Find anything on your storage by name</string>
+    <string name="search_no_results">No files match “%1$s”</string>
+    <string name="cd_clear_search">Clear search</string>
+    <!-- Duplicate finder -->
+    <string name="nav_duplicates">Duplicate files</string>
+    <string name="dup_title">Duplicate files</string>
+    <string name="dup_desc">Identical copies wasting space</string>
+    <string name="dup_none">No duplicate files found</string>
+    <string name="dup_keep_hint">The oldest copy of each file is kept. At least one copy always stays.</string>
+    <string name="dup_delete_button">Delete %1$s</string>
+    <string name="dup_hashing">Comparing file contents…</string>
+    <plurals name="dup_copies">
+        <item quantity="one">%d copy</item>
+        <item quantity="other">%d copies</item>
+    </plurals>
+    <!-- Archive preview -->
+    <string name="action_browse">Browse contents</string>
+    <string name="archive_extract_all">Extract all</string>
+    <string name="archive_empty">This archive is empty</string>
+    <string name="archive_unreadable">This archive can’t be listed. It may be encrypted or damaged; try Extract all with its password.</string>
+    <string name="archive_password_title">Password required</string>
+    <string name="archive_password_body">“%1$s” is encrypted.</string>
+    <string name="archive_unlock">Unlock</string>
+    <string name="archive_password_label">Password</string>
+    <string name="archive_opening">Opening %1$s…</string>
+    <!-- Network storage (SMB / SFTP / FTP / WebDAV) -->
+    <string name="network_title">Network Storage</string>
+    <string name="network_subtitle">SMB, SFTP, FTP and WebDAV servers on your network</string>
+    <string name="network_empty_title">No servers yet</string>
+    <string name="network_empty_body">Add a shared folder from a PC, NAS or server to browse it here.</string>
+    <string name="network_add">Add server</string>
+    <string name="network_add_title">Add network server</string>
+    <string name="network_protocol_label">Protocol</string>
+    <string name="network_protocol_smb" translatable="false">SMB</string>
+    <string name="network_protocol_sftp" translatable="false">SFTP</string>
+    <string name="network_protocol_ftp" translatable="false">FTP</string>
+    <string name="network_protocol_webdav" translatable="false">WebDAV</string>
+    <string name="network_protocol_webdavs" translatable="false">WebDAVS</string>
+    <string name="network_webdav_https">Use HTTPS (TLS)</string>
+    <string name="network_field_name">Display name (optional)</string>
+    <string name="network_field_host">Host or IP address</string>
+    <string name="network_field_host_help">For example 192.168.1.20 or my-nas.local</string>
+    <string name="network_nearby">Nearby servers</string>
+    <string name="network_nearby_none">No SMB servers found on this network</string>
+    <string name="network_field_port">Port (optional)</string>
+    <string name="network_field_port_default">Default %1$d</string>
+    <string name="network_field_share">Share name</string>
+    <string name="network_field_share_help">The shared folder, for example Public</string>
+    <string name="network_field_path">Remote path (optional)</string>
+    <string name="network_field_path_help_sftp">Leave empty for home folder, or enter a path like /mnt/media</string>
+    <string name="network_field_path_help_ftp">Leave empty for root folder, or enter a path like /pub</string>
+    <string name="network_field_path_help_webdav">Endpoint path, for example /dav or /remote.php/dav/files/user</string>
+    <string name="network_field_user">Username</string>
+    <string name="network_field_user_help">Leave empty to connect as guest</string>
+    <string name="network_field_user_help_sftp">SSH username on the server</string>
+    <string name="network_field_password">Password</string>
+    <string name="network_field_domain">Domain or workgroup (optional)</string>
+    <string name="network_connect">Connect and save</string>
+    <string name="network_connecting">Connecting…</string>
+    <string name="network_password_note">Encrypted with a key kept in Android Keystore. Leave empty to reuse the password saved for this username.</string>
+    <string name="network_guest">Guest</string>
+    <string name="network_status_connected">Connected</string>
+    <string name="network_remember_password">Remember password</string>
+    <string name="network_edit">Edit server</string>
+    <string name="network_edit_title">Edit network server</string>
+    <string name="network_save">Test and save</string>
+    <string name="network_password_keep_note">Leave empty to keep the current password.</string>
+    <string name="network_password_not_saved_note">Not saved. You will be asked once each time you open Findex.</string>
+    <string name="network_error_password_required">Password needed to connect</string>
+    <string name="network_unlock">Unlock</string>
+    <string name="network_unlock_title">Connect to “%1$s”</string>
+    <string name="network_unlock_body">Password for %1$s. Kept until you close Findex.</string>
+    <string name="network_status_offline">Disconnected. %1$s</string>
+    <string name="network_retry">Retry connection</string>
+    <string name="network_remove">Remove server</string>
+    <string name="network_remove_title">Remove “%1$s”?</string>
+    <string name="network_remove_body">The saved login and any downloaded copies are deleted. Files on the server are not touched.</string>
+    <string name="network_error_host">Can’t reach the server. Check the address, port, and that you are on the same network.</string>
+    <string name="network_error_auth">Sign-in failed. Check the username and password.</string>
+    <string name="network_error_share">No share or remote path with that name on this server.</string>
+    <string name="network_error_denied">Access denied for this account.</string>
+    <string name="network_error_unknown">Something went wrong talking to the server.</string>
+    <string name="rail_network">Network</string>
+    <string name="new_tab_title">Open new tab in</string>
+    <string name="error_network">Couldn’t reach the network share</string>
+    <string name="error_not_supported_network">Not available on network shares</string>
+    <string name="network_opening_remote">Downloading %1$s…</string>
+    <!-- BEGIN foundation (W1: drawer, entry actions, operation titles, failures) -->
+    <string name="drawer_section_more">More</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_large_files">Large files</string>
+    <string name="nav_recent_changes">Recent changes</string>
+    <string name="nav_vault">Vault</string>
+    <string name="action_batch_rename">Batch rename</string>
+    <string name="action_move_to_vault">Move to vault</string>
+    <string name="action_compress_image">Compress images</string>
+    <string name="action_tags">Tags</string>
+    <string name="action_pin_shortcut">Add to home screen</string>
+    <string name="op_title_batch_rename">Renaming %1$s item(s)</string>
+    <string name="op_title_image_transform">Compressing %1$s image(s)</string>
+    <string name="op_title_vault_import">Moving %1$s item(s) to the vault</string>
+    <string name="op_title_vault_export">Restoring %1$s item(s) from the vault</string>
+    <string name="op_title_vault_delete">Deleting %1$s item(s) from the vault</string>
+    <string name="error_vault_locked">The vault is locked</string>
+    <string name="error_nested_selection">Can\'t rename a folder and items inside it together. Rename them separately.</string>
+    <string name="error_name_conflict">A file with that name already exists</string>
+    <string name="error_op_invalid_name">That name isn\'t allowed</string>
+    <string name="error_unsupported_image">This image format isn\'t supported</string>
+    <string name="placeholder_coming_soon">Coming soon</string>
+    <string name="selection_expired">The selection expired. Select the files again.</string>
+    <!-- END foundation -->
+    <!-- BEGIN batch-rename -->
+    <string name="rename_title">Batch rename</string>
+    <string name="rename_pattern_label">Name pattern</string>
+    <string name="rename_token_name">Name</string>
+    <string name="rename_token_ext">Extension</string>
+    <string name="rename_token_counter">Counter</string>
+    <string name="rename_token_date">Date</string>
+    <string name="rename_token_parent">Parent folder</string>
+    <string name="rename_find_label">Find</string>
+    <string name="rename_replace_label">Replace with</string>
+    <string name="rename_regex">Use regular expression</string>
+    <string name="rename_ignore_case">Ignore case</string>
+    <string name="rename_case_none">Keep case</string>
+    <string name="rename_case_lower">Lowercase</string>
+    <string name="rename_case_upper">Uppercase</string>
+    <string name="rename_case_title">Title case</string>
+    <string name="rename_counter_start">Start at</string>
+    <string name="rename_counter_step">Step</string>
+    <string name="rename_counter_pad">Digits</string>
+    <string name="rename_touch_extension">Change extension too</string>
+    <string name="rename_status_unchanged">Unchanged</string>
+    <string name="rename_status_duplicate">Duplicate name</string>
+    <string name="rename_status_exists">Name already exists</string>
+    <string name="rename_status_invalid">Invalid name</string>
+    <string name="rename_status_bad_regex">Invalid pattern</string>
+    <string name="rename_apply">Rename</string>
+    <plurals name="rename_summary">
+        <item quantity="one">%d item will be renamed</item>
+        <item quantity="other">%d items will be renamed</item>
+    </plurals>
+    <!-- END batch-rename -->
+    <!-- BEGIN large-files -->
+    <string name="bigfiles_title">Large and old files</string>
+    <string name="bigfiles_size_any">Any size</string>
+    <string name="bigfiles_size_100mb">Over 100 MB</string>
+    <string name="bigfiles_size_500mb">Over 500 MB</string>
+    <string name="bigfiles_size_1gb">Over 1 GB</string>
+    <string name="bigfiles_age_any">Any age</string>
+    <string name="bigfiles_age_30d">Older than 30 days</string>
+    <string name="bigfiles_age_90d">Older than 90 days</string>
+    <string name="bigfiles_age_6mo">Older than 6 months</string>
+    <string name="bigfiles_age_1y">Older than 1 year</string>
+    <string name="bigfiles_category_any">Any type</string>
+    <string name="bigfiles_include_hidden">Include hidden files</string>
+    <string name="bigfiles_hint_modified">Age is based on last modified date</string>
+    <string name="bigfiles_empty">No files match these filters</string>
+    <plurals name="bigfiles_selected">
+        <item quantity="one">%d file selected</item>
+        <item quantity="other">%d files selected</item>
+    </plurals>
+    <!-- END large-files -->
+    <!-- BEGIN image-compress -->
+    <string name="imgc_title">Compress images</string>
+    <string name="imgc_preset_small">Small</string>
+    <string name="imgc_preset_medium">Medium</string>
+    <string name="imgc_preset_large">Large</string>
+    <string name="imgc_preset_custom">Custom</string>
+    <string name="imgc_max_edge">Longest edge (px)</string>
+    <string name="imgc_scale_percent">Scale (%)</string>
+    <string name="imgc_quality">Quality</string>
+    <string name="imgc_format_keep">Keep original</string>
+    <string name="imgc_format_jpeg" translatable="false">JPEG</string>
+    <string name="imgc_format_webp" translatable="false">WebP</string>
+    <string name="imgc_format_png" translatable="false">PNG</string>
+    <string name="imgc_output_copy">Save as copy</string>
+    <string name="imgc_output_replace">Replace originals</string>
+    <string name="imgc_output_folder">Save to folder</string>
+    <string name="imgc_keep_metadata">Keep location and camera info</string>
+    <string name="imgc_estimate">Estimated size: %1$s</string>
+    <string name="imgc_replace_warning">Originals will be overwritten and can\'t be undone.</string>
+    <plurals name="imgc_skipped">
+        <item quantity="one">%d image skipped</item>
+        <item quantity="other">%d images skipped</item>
+    </plurals>
+    <!-- END image-compress -->
+    <!-- BEGIN vault -->
+    <string name="vault_title">Vault</string>
+    <string name="vault_setup_title">Set up your vault</string>
+    <string name="vault_setup_password">Vault password</string>
+    <string name="vault_setup_confirm">Confirm password</string>
+    <string name="vault_setup_mismatch">Passwords don\'t match</string>
+    <string name="vault_setup_strength_weak">Weak</string>
+    <string name="vault_setup_strength_fair">Fair</string>
+    <string name="vault_setup_strength_strong">Strong</string>
+    <string name="vault_setup_biometric">Unlock with fingerprint or face</string>
+    <string name="vault_setup_warning_no_recovery">There is no password recovery. If you forget the password, your files are lost.</string>
+    <string name="vault_setup_warning_not_secure_erase">Original files are removed normally, not securely erased. Deleted data may be recoverable from storage.</string>
+    <string name="vault_setup_acknowledge">I understand the risks</string>
+    <string name="vault_setup_create">Create vault</string>
+    <string name="vault_unlock_title">Unlock vault</string>
+    <string name="vault_unlock_password">Password</string>
+    <string name="vault_unlock_biometric">Use fingerprint or face</string>
+    <string name="vault_unlock_wrong_password">Wrong password</string>
+    <string name="vault_unlock_lockout">Too many attempts. Try again in %1$s.</string>
+    <string name="vault_biometric_prompt_title">Unlock vault</string>
+    <string name="vault_biometric_prompt_subtitle">Confirm it\'s you</string>
+    <string name="vault_biometric_prompt_negative">Use password</string>
+    <string name="vault_biometric_invalidated">Fingerprint or face changed. Unlock with your password and set biometrics up again.</string>
+    <string name="vault_add_files">Add files</string>
+    <string name="vault_import_confirm">Move to vault? The originals are deleted permanently, not sent to the bin.</string>
+    <string name="vault_export_original">Restore to original location</string>
+    <string name="vault_export_choose_folder">Choose folder</string>
+    <string name="vault_open_external_warning">Opening outside the vault leaves an unencrypted copy on this device.</string>
+    <string name="vault_menu_change_password">Change password</string>
+    <string name="vault_menu_biometric">Fingerprint or face unlock</string>
+    <string name="vault_menu_auto_lock">Auto-lock</string>
+    <string name="vault_menu_lock_now">Lock now</string>
+    <string name="vault_auto_lock_immediately">Immediately</string>
+    <string name="vault_auto_lock_1min">After 1 minute</string>
+    <string name="vault_auto_lock_5min">After 5 minutes</string>
+    <string name="vault_auto_lock_screen_off">When screen turns off</string>
+    <string name="vault_restore_title">Restore to original location?</string>
+    <string name="vault_restore_body">Files are decrypted and moved back to their original folders. Missing folders are created again.</string>
+    <string name="vault_restore_action">Restore</string>
+    <string name="vault_empty">Your vault is empty</string>
+    <string name="vault_locked_banner">The vault is locked. Unlock it to see your files.</string>
+    <string name="cd_vault_lock">Lock vault</string>
+    <string name="vault_setup_min_length">Use at least 8 characters</string>
+    <string name="vault_unlock_action">Unlock</string>
+    <string name="vault_password_current">Current password</string>
+    <string name="vault_password_new">New password</string>
+    <string name="vault_password_changed">Password changed</string>
+    <string name="vault_unreadable_title">Vault key can\'t be read</string>
+    <string name="vault_unreadable_body">Encrypted files are in the .FindexVault folder, but its vault.key file is missing or damaged. Restore vault.key from a backup to open them. A new vault is not created, so the files stay recoverable.</string>
+    <string name="vault_rebuild_title">Files from an earlier install</string>
+    <string name="vault_rebuild_body">Encrypted files were found in the vault folder. Restore them to the list?</string>
+    <string name="vault_rebuild_action">Restore list</string>
+    <string name="vault_add_files_hint">In the explorer, long-press files or folders and choose Move to vault.</string>
+    <string name="vault_delete_confirm">Delete %1$d item(s) from the vault? They can\'t be recovered.</string>
+    <string name="vault_biometric_error">Fingerprint or face unlock is not available</string>
+    <string name="vault_import_ready">%1$d item(s) will be encrypted. The originals are deleted permanently, not sent to the bin.</string>
+    <!-- END vault -->
+    <!-- BEGIN viewers -->
+    <string name="viewer_text_save">Save</string>
+    <string name="viewer_text_saved">Saved</string>
+    <string name="viewer_text_unsaved_title">Discard changes?</string>
+    <string name="viewer_text_unsaved_body">Your edits will be lost.</string>
+    <string name="viewer_text_discard">Discard</string>
+    <string name="viewer_text_conflict_title">File changed on disk</string>
+    <string name="viewer_text_conflict_body">Another app changed this file since you opened it.</string>
+    <string name="viewer_text_overwrite">Overwrite</string>
+    <string name="viewer_text_read_only">Read only</string>
+    <string name="viewer_text_truncated">File is too large. Showing the first part.</string>
+    <string name="viewer_text_not_text">This file isn\'t plain text.</string>
+    <string name="viewer_text_find">Find</string>
+    <string name="viewer_text_wrap">Wrap lines</string>
+    <string name="viewer_text_undo">Undo</string>
+    <string name="viewer_text_redo">Redo</string>
+    <string name="viewer_text_encoding">Encoding</string>
+    <string name="viewer_pdf_page_of">Page %1$d of %2$d</string>
+    <string name="viewer_pdf_go_to_page">Go to page</string>
+    <string name="viewer_pdf_protected">This PDF is password protected</string>
+    <string name="viewer_pdf_password">Password</string>
+    <string name="viewer_pdf_downloading">Downloading PDF…</string>
+    <string name="viewer_pdf_error">Couldn\'t open this PDF</string>
+    <string name="viewer_audio_play">Play</string>
+    <string name="viewer_audio_pause">Pause</string>
+    <string name="viewer_audio_next">Next track</string>
+    <string name="viewer_audio_previous">Previous track</string>
+    <string name="viewer_audio_repeat">Repeat</string>
+    <string name="viewer_audio_shuffle">Shuffle</string>
+    <string name="viewer_audio_queue">Queue</string>
+    <string name="viewer_audio_now_playing">Now playing</string>
+    <string name="cleaner_hub_title">Cleaner</string>
+    <string name="cleaner_hub_subtitle">Everything that frees up space, in one place</string>
+    <string name="cleaner_hub_apps">App media</string>
+    <string name="cleaner_hub_files">Find space hogs</string>
+    <string name="large_files_desc">Big and old files worth a second look</string>
+    <string name="viewer_audio_error">Couldn\'t play this file</string>
+    <string name="viewer_text_error">Couldn\'t read or save this file</string>
+    <!-- END viewers -->
+    <!-- BEGIN tags-favorites -->
+    <string name="tags_title">Tags</string>
+    <string name="tags_new">New tag</string>
+    <string name="tags_name_hint">Tag name</string>
+    <string name="tags_color_red">Red</string>
+    <string name="tags_color_orange">Orange</string>
+    <string name="tags_color_yellow">Yellow</string>
+    <string name="tags_color_green">Green</string>
+    <string name="tags_color_teal">Teal</string>
+    <string name="tags_color_blue">Blue</string>
+    <string name="tags_color_purple">Purple</string>
+    <string name="tags_color_pink">Pink</string>
+    <string name="tags_rename">Rename tag</string>
+    <string name="tags_delete_title">Delete tag “%1$s”?</string>
+    <string name="tags_delete_body">Files keep their data. Only the tag is removed.</string>
+    <string name="tags_empty">No tags yet</string>
+    <string name="favorites_title">Favorites</string>
+    <string name="favorites_folders">Folders</string>
+    <string name="favorites_files">Files</string>
+    <string name="favorites_tags">Tags</string>
+    <string name="favorites_empty">Nothing saved yet</string>
+    <string name="tags_apply">Apply</string>
+    <string name="tags_save">Save</string>
+    <string name="tags_files_empty">No files with this tag</string>
+    <!-- END tags-favorites -->
+    <!-- BEGIN shortcuts -->
+    <string name="shortcut_pinned">Shortcut added to home screen</string>
+    <string name="shortcut_unsupported">Your launcher doesn\'t support shortcuts</string>
+    <string name="shortcut_folder_missing">This folder no longer exists</string>
+    <!-- END shortcuts -->
+    <!-- BEGIN recent-changes-growth -->
+    <string name="changes_title">Recent changes</string>
+    <string name="changes_today">Today</string>
+    <string name="changes_yesterday">Yesterday</string>
+    <string name="changes_range_1d">Last 24 hours</string>
+    <string name="changes_range_7d">Last 7 days</string>
+    <string name="changes_range_30d">Last 30 days</string>
+    <string name="changes_empty">No recent changes</string>
+    <string name="changes_limit_hint">Showing only the latest changes.</string>
+    <string name="growth_title">Storage growth</string>
+    <string name="growth_range_30d">30 days</string>
+    <string name="growth_range_90d">90 days</string>
+    <string name="growth_range_1y">1 year</string>
+    <string name="growth_delta_up">Up %1$s</string>
+    <string name="growth_delta_down">Down %1$s</string>
+    <string name="growth_empty">Not enough history yet. Findex records storage daily.</string>
+    <string name="viewer_pdf_dark_pages">Dark pages</string>
+    <string name="settings_builtin_viewers">Built-in viewers</string>
+    <string name="settings_builtin_viewers_desc">Open photos, videos, PDFs, text and audio in Findex. Off uses your default apps</string>
+    <string name="widget_label">Findex storage</string>
+    <string name="widget_description">Storage use, quick clean and your bookmarked folders</string>
+    <string name="widget_used">%1$d%% used</string>
+    <string name="widget_free">%1$s free of %2$s</string>
+    <string name="settings_cleanup_reminder">Cleanup reminder</string>
+    <string name="settings_cleanup_reminder_desc">Once a week, tell me when there is junk worth cleaning</string>
+    <string name="cleanup_reminder_channel">Cleanup reminders</string>
+    <string name="cleanup_reminder_title">%1$s can be freed</string>
+    <string name="cleanup_reminder_text">Thumbnails, temp files and leftovers you can clean</string>
+    <string name="cleanup_reminder_action">Clean</string>
+    <string name="settings_storage_history">Storage history</string>
+    <string name="settings_storage_history_desc">Keep daily storage snapshots for the growth chart</string>
+    <!-- END recent-changes-growth -->
+    <!-- BEGIN share-phone -->
+    <string name="nav_share_phone">Share this phone</string>
+    <string name="share_tile_running">%1$s · PIN %2$s</string>
+    <string name="share_tile_starting">Starting…</string>
+    <string name="share_tile_no_network">No Wi-Fi</string>
+    <string name="share_tile_off">Off</string>
+    <string name="share_channel_name">Share this phone</string>
+    <string name="share_notification_title">Sharing this phone</string>
+    <string name="share_notification_text">Open %1$s · PIN %2$s</string>
+    <string name="share_stop">Stop</string>
+    <string name="share_start">Start sharing</string>
+    <string name="share_starting">Starting…</string>
+    <string name="share_intro_title">Open your files on a computer</string>
+    <string name="share_intro_body">Findex starts a small web server on this phone. Any browser on the same Wi-Fi or hotspot can open it with a one-time PIN.</string>
+    <string name="share_no_network">Connect to Wi-Fi or turn on the hotspot first.</string>
+    <string name="share_open_url">Open in a browser on your computer</string>
+    <string name="share_pin">PIN</string>
+    <string name="share_copy_url">Copy address</string>
+    <string name="share_copied">Address copied</string>
+    <plurals name="share_clients">
+        <item quantity="one">%d browser signed in</item>
+        <item quantity="other">%d browsers signed in</item>
+    </plurals>
+    <string name="share_clients_none">No browser signed in yet</string>
+    <string name="share_access">Access</string>
+    <string name="share_access_hint">Changes apply right away, even to connected browsers.</string>
+    <string name="share_level_view">View</string>
+    <string name="share_level_download">Download</string>
+    <string name="share_level_full">Full</string>
+    <string name="share_perm_media">Media sections</string>
+    <string name="share_perm_media_desc">Photos, videos, audio, documents and more</string>
+    <string name="share_perm_files">File explorer</string>
+    <string name="share_perm_files_desc">Browse every folder on internal storage and SD card</string>
+    <string name="share_perm_download">Open and download</string>
+    <string name="share_perm_download_desc">Preview, stream and save files on the computer</string>
+    <string name="share_perm_upload">Upload</string>
+    <string name="share_perm_upload_desc">Add files and create folders from the computer</string>
+    <string name="share_perm_modify">Rename and delete</string>
+    <string name="share_perm_modify_desc">Deleted files go to the Recycle Bin</string>
+    <string name="share_auto_stop">Auto stop</string>
+    <string name="share_auto_stop_desc">Stop the server after this long without any request</string>
+    <string name="share_minutes">%d min</string>
+    <string name="share_never">Never</string>
+    <string name="share_security_note">Traffic is not encrypted. Share only on networks you trust.</string>
+    <!-- END share-phone -->
+    <string name="clipboard_copied_hint">Copied. Open a folder and tap Paste.</string>
+    <string name="clipboard_cut_hint">Cut. Open a folder and tap Move here.</string>
+
+    <!-- Folder backup (one-way sync to a network share) -->
+    <string name="sync_title">Folder sync</string>
+    <string name="sync_subtitle">Keep phone folders in sync with a network share</string>
+    <string name="sync_empty">No syncs yet. Pair a phone folder with a folder on one of your network servers.</string>
+    <string name="sync_add">New sync</string>
+    <string name="sync_save">Save and sync now</string>
+    <string name="sync_field_name">Name</string>
+    <string name="sync_field_source">Phone folder</string>
+    <string name="sync_field_source_help">Subfolders are included</string>
+    <string name="sync_field_server">Network server</string>
+    <string name="sync_field_remote">Folder on the server</string>
+    <string name="sync_field_remote_help">Created if missing</string>
+    <string name="sync_no_servers">Add a network server first</string>
+    <string name="sync_locked_hint">Servers that ask for the password each time are not listed: a sync runs in the background.</string>
+    <string name="sync_interval">Schedule</string>
+    <string name="sync_interval_manual">Manual only</string>
+    <string name="sync_interval_6h">Every 6 hours</string>
+    <string name="sync_interval_daily">Daily</string>
+    <string name="sync_interval_weekly">Weekly</string>
+    <string name="sync_wifi_only">Only on Wi-Fi</string>
+    <string name="sync_run_now">Sync now</string>
+    <string name="sync_delete">Delete sync</string>
+    <string name="sync_delete_title">Delete %1$s?</string>
+    <string name="sync_delete_body">Scheduled runs stop. Files on the phone and on the server stay.</string>
+    <string name="sync_never_run">Not run yet</string>
+    <string name="sync_last_run">Last run %1$s</string>
+    <plurals name="sync_uploaded">
+        <item quantity="one">%d file sent</item>
+        <item quantity="other">%d files sent</item>
+    </plurals>
+    <plurals name="sync_failed">
+        <item quantity="one">%d failed</item>
+        <item quantity="other">%d failed</item>
+    </plurals>
+    <string name="sync_error_source">Phone folder not found</string>
+    <string name="sync_error_server">The server was removed</string>
+    <string name="sync_error_locked">The server password is not saved</string>
+    <string name="sync_error_other">Failed: %1$s</string>
+    <string name="sync_channel_name">Folder sync</string>
+    <string name="sync_notification_title">Syncing %1$s</string>
+    <plurals name="sync_notification_progress">
+        <item quantity="one">%d file done</item>
+        <item quantity="other">%d files done</item>
+    </plurals>
+    <string name="sync_edit">Sync rules</string>
+    <string name="sync_rules_subtitle">What syncs, which way, and what wins</string>
+    <string name="sync_save_changes">Save rules</string>
+    <string name="sync_section_folders">Folders</string>
+    <string name="sync_section_direction">Direction</string>
+    <string name="sync_section_conflicts">When a file changed on both sides</string>
+    <string name="sync_section_files">Deletions and filters</string>
+    <string name="sync_dir_two_way">Two-way</string>
+    <string name="sync_dir_two_way_desc">New and changed files go both ways.</string>
+    <string name="sync_dir_upload">Phone → server</string>
+    <string name="sync_dir_upload_desc">Backup: the phone sends its files. Changes made on the server are not copied back.</string>
+    <string name="sync_dir_download">Server → phone</string>
+    <string name="sync_dir_download_desc">Mirror: the server sends its files. Changes made on the phone are not sent.</string>
+    <string name="sync_conflict_newer">Newer wins</string>
+    <string name="sync_conflict_newer_desc">The copy changed last replaces the other.</string>
+    <string name="sync_conflict_keep_both">Keep both</string>
+    <string name="sync_conflict_keep_both_desc">The server\'s copy is saved beside it as “name (server date)”.</string>
+    <string name="sync_conflict_phone">Phone wins</string>
+    <string name="sync_conflict_phone_desc">The phone\'s copy replaces the server\'s.</string>
+    <string name="sync_conflict_server">Server wins</string>
+    <string name="sync_conflict_server_desc">The server\'s copy replaces the phone\'s.</string>
+    <string name="sync_conflict_skip">Skip</string>
+    <string name="sync_conflict_skip_desc">Leave both alone and report the conflict.</string>
+    <string name="sync_mirror_deletes">Sync deletions</string>
+    <string name="sync_mirror_deletes_desc">A file deleted on one side is removed on the other: to the Recycle Bin on the phone, to .findex-deleted on the server. Off: it is copied back.</string>
+    <string name="sync_skip_hidden">Skip hidden files</string>
+    <string name="sync_skip_hidden_desc">Names starting with a dot, like .nomedia and .thumbnails</string>
+    <string name="sync_excludes">Exclude</string>
+    <string name="sync_excludes_help">Comma-separated: * matches within a folder, ** across folders</string>
+    <string name="sync_wifi_only_desc">Scheduled runs wait for an unmetered network</string>
+    <string name="sync_charging_only">Only while charging</string>
+    <string name="sync_charging_only_desc">Scheduled runs wait until the phone is plugged in</string>
+    <plurals name="sync_downloaded">
+        <item quantity="one">%d file received</item>
+        <item quantity="other">%d files received</item>
+    </plurals>
+    <plurals name="sync_deleted">
+        <item quantity="one">%d deleted</item>
+        <item quantity="other">%d deleted</item>
+    </plurals>
+    <plurals name="sync_conflicts">
+        <item quantity="one">%d conflict</item>
+        <item quantity="other">%d conflicts</item>
+    </plurals>
+    <string name="action_back_up">Sync with network</string>
+</resources>

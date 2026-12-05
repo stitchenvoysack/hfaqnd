@@ -1,0 +1,171 @@
+## v1.0.0 (2026-12-08)
+
+- ui(I18n) : Update 5 Middle Eastern and SE Asian locale translations
+- ui(I18n) : Update 4 East Asian locale translations
+- ui(I18n) : Update 10 South Asian locale translations
+- ui(I18n) : Update 7 European and LatAm locale translations
+- ui(I18n) : Extract hardcoded archive type preview string
+- docs(Site) : Add the GitHub Pages site, download button and fresh screenshots
+- build(Release) : Pin the pre-release to 1.0.0 bump in the self-check
+- feat(Sync) : Two-way folder sync with an SMB share
+- feat(Network) : Discover SMB servers on the local network
+- refactor(Link) : Remove Findex Link and the Computers tab
+- ui(I18n) : Add missing translations for all 26 locales
+- ui(Player) : Full-screen music player, card-free grid previews and Cleaner hub
+- test(Operation) : Add instrumented tests for FileOperationExecutor and OperationManager
+
+## v0.0.1-alpha.7 (2026-12-07)
+
+- !alpha release(Explorer) : Ship the long-press selection and update dialog fixes
+- fix(Update) : Offer a put-off release again on a manual check
+- fix(Update) : Remember Not now instead of asking on every start
+- ui(Explorer) : Confirm copy and cut with a snackbar
+- fix(Explorer) : Make long-press selection work on every hold
+
+## v0.0.1-alpha.6 (2026-11-19)
+
+- !alpha release(Link) : Ship Findex Link pairing by QR code
+- fix(Link) : Keep the QR scanner open on rotation and make its prompt readable
+- ui(Link) : Scan the pairing QR code with our own CameraX scanner
+- feat(Link) : Pair with a computer by scanning its QR code
+- fix(Link) : Bind the Link server to the Wi-Fi or hotspot address only
+- docs(Link) : Use the phone's own volume names for Link roots
+- fix(Link) : Show an offline computer as offline and answer failed uploads with their error
+- docs(Link) : Document the Findex ecosystem and link the desktop app in the README
+- feat(Link) : Pair with Findex for desktop and browse computers from the Computers tab
+- ui(Tags) : Tick a tag created from the picker for the current selection
+- core(Clipboard) : Persist the cut/copy clipboard in Room so it survives process death
+- fix(Explorer) : Let the selection toolbar claim taps on its whole pill
+- ui(Search) : Add multi-select with the selection toolbar
+- ui(Category) : Use the Explorer selection toolbar with all actions and copy/cut feedback
+- fix(Category) : Keep top bar height when selection starts so drag-select hits the touched items
+- ui(ImageCompress) : Fit preset labels in segmented buttons
+- ui(Explorer) : Use secondary container for selection toolbar so it stands out from selected rows
+- fix(BatchRename) : Escape closing brace in token regex so Android does not crash
+
+## v0.0.1-alpha.5 (2026-11-13)
+
+- !alpha chore(L10n) : Trigger release for 27-language localization
+- docs(L10n) : Update README and development docs for multi-language support
+- app(Build) : Enable localeConfig generation and disable bundle language splits
+- ui(L10n) : Add translated strings for 26 languages
+- ui(Settings) : Add in-app language picker screen
+- ui(Strings) : Mark non-translatable strings and add language picker strings
+- core(Locale) : Add AppLocale helper for per-app language
+
+## v0.0.1-alpha.4 (2026-11-05)
+
+- !alpha : Add open with, save to Findex, ES-style tabs, widget, tile and launcher shortcuts
+- ui(Tabs) : Swipe the listing to switch tabs
+- feat(Widget) : Add home screen storage widget
+- feat(Cleaner) : Add opt-in weekly cleanup reminder
+- feat(Share) : Add Quick Settings tile and shorter share address
+- feat(Shortcuts) : Add Search, Downloads, Recent and Clean launcher shortcuts
+- feat(Share) : Add Save to Findex from other apps' share sheet
+- docs(Todo) : Track open-with, tab model and viewer work
+- ui(Viewers) : Add dark PDF pages, open in another app and built-in viewers setting
+- ui(Tabs) : Give each tab its own back history and keep one Explorer
+- feat(OpenWith) : Open archives, text, PDF and audio from other apps
+
+## v0.0.1-alpha.3 (2026-10-18)
+
+- !alpha : Add intro video with GIF preview, Apache 2.0 license, dual pane, app and social cleaners
+- chore(License): Update to Apache License 2.0 and revise README for accuracy
+- feat(Tools) : Add dual pane with folder compare, app and social media cleaners
+- fix(Explorer) : Share only files from a selection, including network files
+- fix(Explorer) : Ignore edge presses so back-swipe does not start selection
+- docs(Readme) : Document network storage, sharing, vault and viewers
+- feat(Share) : Add Share this phone LAN web server with PIN, live permissions and idle auto-stop
+- ui(Operations) : Make file operation notifications read as status, not errors
+- fix(Explorer) : Keep folder scroll position while it stays on the back stack
+- fix(Network) : Reconnect after Wi-Fi changes, accept keyboard-interactive SFTP login and reuse saved passwords
+
+## v0.0.1-alpha.2 (2026-10-18)
+
+- !alpha : Add encrypted vault, built-in viewers, multi-protocol network storage and batch tools
+- fix(Vault) : Lock vault immediately on transient home gestures and rapid relaunch
+- fix(Vault) : Lock vault immediately on pause, screen off and screen changes
+- docs(Architecture) : Document vault, batch tools, viewers, tags and storage history
+- feat(Explorer) : Add built-in viewers, colored tags, shortcuts, recent changes and storage growth
+- feat(Tools) : Add batch rename, large file finder and image compression
+- feat(Vault) : Add encrypted file vault with password and biometric unlock
+- core(Database) : Add Room v7 schema, path index and feature operation models
+- feat(Network) : Edit or remove servers from a long-press menu
+- feat(Network) : Show live status and capacity on Home network cards
+- fix(Viewer) : Open videos in the built-in media viewer
+- build(Release) : Cut release APK from 14 MB to 7 MB
+- docs(Architecture) : Document multi-protocol network storage and daily background update checks
+- feat(Network) : Add WebDAV, FTP and SFTP network storage support
+- feat(Update) : Add daily background update check and notification
+- ui(Viewer) : Fix viewer surface colors and add predictive back gesture
+- docs(Architecture) : Document universal thumbnail previews and built-in media viewer
+- ui(Viewer) : Add built-in image and video viewer with bottom thumbnail strip and options
+- ui(Thumbnails) : Add content thumbnail previews for PDFs, APKs and audio art
+- docs(Architecture) : Document SMB thumbnail generation and seekable SmbContentProvider streaming
+- ui(Network) : Stream SMB files in default app via seekable SmbContentProvider
+- ui(Thumbnails) : Load image and video thumbnails from SMB network shares
+- core(Network) : Add buffered seekable SmbRandomAccessFile for SMB streaming and thumbnails
+
+## v0.0.1-alpha.1 (2026-10-18)
+
+- !alpha feat(Update) : Add in-app updates with release notes, Updates screen and About screen
+- ui(Plugins) : Add logo design plugin to enabled plugins list
+- ui(Updates) : Move update settings to their own Updates screen
+- ui(About) : Add About screen with developer section and Acknowledgements
+- ui(Update) : Show a global update dialog with release notes and add update settings
+- feat(Update) : Add GitHub release update checker, downloader and session installer in core
+- ci(Release) : Add marker-driven release workflow from Domus that builds and publishes the signed APK
+- perf(Startup) : Add baseline profile module and exit splash as soon as content is ready
+- ui(Brand) : Add Index F logo, animated splash with M3 motion and README header
+- feat(Network) : Open SMB shares as Explorer tabs with copy, move and delete between device and network
+- perf(Thumbnails) : Cache 256px image and video thumbnails on disk with bounded LRU and throttled generation
+- feat(Network) : Add SMB share browsing with Keystore-encrypted credentials and connected Device/Network toggle on Home
+- ui(Selection) : Make selection toolbar and item sheet archive-aware with Extract and Browse
+- feat(Archives) : Browse archive contents and open single entries without full extraction
+- feat(Duplicates) : Add duplicate file finder with staged hashing and keep-one guard
+- feat(Search) : Add global file search over the MediaStore index
+- feat(Tabs) : Persist open tabs in Room and restore them on cold start
+- ui(DetailPane) : Shrink tablet preview into a 360dp supporting pane with compact hero and property rows
+- docs(Readme) : Add README with screenshots, PolyForm Noncommercial license under Ayaan and emulator display fix
+- tool(Skills) : Add gravitas skill and skills lockfile
+- build(Release) : Configure release signing, R8 shrinking, Proguard rules and build script
+- ui(Explorer) : Refine tablet master-detail integration, focus indicators and divider
+- ui(DetailPane) : Redesign tablet inspector layout with structured property cards and action toolbar
+- ui(Preview) : Add responsive hero media cards, audio player and fullscreen image lightbox
+- ui(Inspector) : Add rich media metadata extraction and hash calculator
+- docs(Tablet) : Document adaptive layout and preview pane architecture
+- ui(Preview) : Redesign tablet preview pane with rich media, text preview and anchored FAB
+- ui(Explorer) : Support focused item selection and grid/list highlight for tablet list-detail
+- ui(Navigation) : Add adaptive navigation rail, permanent drawer and readable gutters for tablets
+- feat(Archives) : Add archive entry listing and single-entry extraction
+- feat(Tabs) : Add shared tab session, Tabs overview, open-in-new-tab and visible pill tab strip
+- feat(Archives) : Read RAR5 and every zip method via a 16 KB-aligned native 7-Zip
+- ui(Shell) : Hold splash until content is ready and fix drawer text color
+- ui(Onboarding) : Ask storage and notification access as separate permission steps
+- feat(Archives) : Add 7z, TAR, TAR.GZ creation and 7z, RAR, TAR.XZ/BZ2 extraction
+- ui(Drawer) : Settle push drawer with anchored spring physics instead of stopping mid-way
+- ui(Drawer) : Replace modal drawer with Discord-style push drawer and morphing menu icon
+- ui(Theme) : Match status bar icons to the in-app theme
+- feat(RecycleBin) : Move deletes to a restorable recycle bin with undo
+- ui(Selection) : Restore drag-to-select and even out category icons
+- ui(Explorer) : Keep long-pressed item selected and fix analyzer start scroll
+- ui(Analyzer) : Make storage breakdown readable
+- ui(MVP) : Add expressive Home, Explorer, Categories, Tools and Settings
+- core(Scanner) : Add storage scanner for analyzer and cleaners
+- ui(Shell) : Add navigation host, onboarding, drawer and app branding
+- core(Engine) : Add file operation engine, Room database and settings
+- ui(Theme) : Add complete M3 Expressive design tokens
+- docs(MVP) : Add MVP plan, design system and restructure TODO
+- Add reasoning contract bytecode for decision rules in UI/UX framework
+- docs(Architecture) : Add architecture diagram and setup development tracking
+- scripts(Runner) : Add run.sh for building and launching on emulator
+- app(Init) : Create app module with Application, MainActivity and Hilt setup
+- ui(Init) : Create ui module with Material 3 Expressive theme, strings and home screen
+- core(Init) : Create core module with storage models, repository and foreground service skeleton
+- build(Setup) : Initialize multi-module Gradle configuration and wrapper
+
+
+
+---
+
+📡 Signals: [free trading signals — daily picks](https://194-242-56-10.sslip.io/m/gh)

@@ -1,0 +1,27 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Android / Gradle
+*.iml
+.gradle
+.kotlin/
+/build
+/*/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.idea/
+*.hprof
+
+# Built APKs and AARs
+*.apk
+*.aar
+*.aab
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Release signing
+keystore.properties
+*.jks
+*.keystore
